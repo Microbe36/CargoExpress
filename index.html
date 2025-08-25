@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Cargo Express</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <a href="/"><img src="img/logo/logo.png" alt=""></a>
+            </div>
+            <div class="header__links">
+                <a href="#about" class="links-scroll">О нас</a>
+                <a href="#services" class="links-scroll">Услуги</a>
+                <a href="#calculation" class="links-scroll">Расчёт стоимости</a>
+                <a href="#faq" class="links-scroll">Частые вопросы</a>
+                <a href="#contacts" class="links-scroll">Контакты</a>
+            </div>
+            <div class="hedaer__contacts">
+                <div class="hedaer__contacts-phone">
+                    <a href="">+7 (999) 999 99-99</a>
+                </div>
+                <div class="hedaer__contacts-button">
+                    <button id="openModal">Перезвоните мне</button>
+                </div>
+            </div>
+            <div class="burger-menu">
+                <input id="menu-toggle" type="checkbox" />
+                <label class="menu-btn" for="menu-toggle">
+                    <span></span>
+                </label>
+
+                <ul class="menubox">
+                    <div class="menubox__logo">
+                        <img src="img/logo/logo.png" alt="">
+                    </div>
+                    <a class="burger-menu-item links-scroll" href="#about">О нас</a>
+                    <a class="burger-menu-item links-scroll" href="#services">Услуги</a>
+                    <a class="burger-menu-item links-scroll" href="#colculation">Расчёт стоимости</a>
+                    <a class="burger-menu-item links-scroll" href="#faq">Частые вопросы</a>
+                    <a class="burger-menu-item links-scroll" href="#contacts">Контакты</a>
+                    <a class="burger-menu-item" href="tel:+79999999999">+7 (999) 999 99-99</a>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="formContent">
+                <p>Заказать звонок</p>
+                <form id="callOrderForm">
+                    <div class="form-group-modal">
+                        <label for="name">Имя:</label>
+                        <input type="text" id="name" name="name" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form-group-modal">
+                        <label for="phone">Номер телефона:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (999) 999-99-99" required>
+                    </div>
+                    <div id="commonError" class="error-message" style="display: none;"></div>
+                    <button class="modal-btn" type="submit">Отправить</button>
+                    <div>
+                        <span class="mini-text modal-info">Нажимая кнопку “Отправить”, вы даёте согласие на обработку
+                            персональных данных</span>
+                    </div>
+                </form>
+            </div>
+            <div id="successMessage" style="display: none;">
+                <p>ФОРМА ОТПРАВЛЕНА <br>
+                    Мы перезвоним вам в течении 15 минут</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="banner">
+        <div class="banner__container">
+            <div class="banner__content">
+                <div class="banner__content-title">
+                    <h1>Надёжные грузоперевозки по <span class="text-red">всей стране</span></h1>
+                </div>
+                <div class="banner__content-subtitle">
+                    Гарантируем безопасность и эффективность доставки ваших грузов
+                </div>
+                <div class="banner__content-btn">
+                    <a class="links-scroll" href="#contacts">Оставить заявку</a>
+                </div>
+                <div class="banner__content-items">
+
+                    <div class="banner__content-items-item">
+                        <div class="banner__content-items-item-img">
+                            <img src="img/main/1.png" alt="">
+                        </div>
+                        <div class="banner__content-items-item-text">
+                            <div class="banner__content-items-item-text-title">
+                                Гарантия сроков
+                            </div>
+                            <div class="banner__content-items-item-text-desc">
+                                Доставим в срок
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="banner__content-items-item">
+                        <div class="banner__content-items-item-img">
+                            <img src="img/main/2.png" alt="">
+                        </div>
+                        <div class="banner__content-items-item-text">
+                            <div class="banner__content-items-item-text-title">
+                                Гарантия качества
+                            </div>
+                            <div class="banner__content-items-item-text-desc">
+                                Доставка по договору
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="banner__image">
+                <img src="img/main/main.png" alt="">
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about__container">
+            <div class="about__image">
+                <img src="img/about/1.jpg" alt="">
+            </div>
+            <div class="about__content">
+                <div class="about__content-title">
+                    О компании
+                </div>
+                <div class="about__content-text">
+                    В Cargo Express мы специализируемся на безопасной и эффективной доставке ваших грузов, независимо от
+                    расстояния.<br>С нашими современными логистическими решениями и преданной командой профессионалов мы
+                    гарантируем, что ваш груз прибудет вовремя и в идеальном состоянии. Будь то местные доставки или
+                    международные перевозки, мы готовы предоставить исключительный сервис, адаптированный под ваши
+                    потребности.
+                    Выбирайте Cargo Express для надежности, скорости и спокойствия в каждой отправке!
+                </div>
+                <div class="about__content-desc">
+
+                    <div class="about__content-desc-item">
+                        <div class="about__content-desc-item-title">
+                            5+ лет
+                        </div>
+                        <div class="about__content-desc-item-text">
+                            На рынке грузоперевозок
+                        </div>
+                    </div>
+
+                    <div class="about__content-desc-item">
+                        <div class="about__content-desc-item-title">
+                            1000+
+                        </div>
+                        <div class="about__content-desc-item-text">
+                            Грузов успешно доставленно
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="work">
+        <div class="work__container">
+
+            <div class="work__title title">
+                Как происходит работа
+            </div>
+
+            <div class="work__items">
+            </div>
+        </div>
+    </section>
+
+
+    <section class="services" id="services">
+        <div class="services__container">
+            <div class="services__title title">
+                Наши услуги
+            </div>
+
+            <div class="services__list">
+            </div>
+        </div>
+    </section>
+
+    <section class="calculation" id="calculation">
+        <div>
+            <div class="calculation__title">
+                Расчёт стоимости
+            </div>
+            <div class="calculation__subtitle">
+                Получите расчёт стоимости и консультацию в течение двух часов
+            </div>
+        </div>
+        <div class="calculation__container">
+            <form class="calculation__form" id="calculationForm" method="post" novalidate>
+                <!-- Шаг 1 -->
+                <div class="step step-1">
+                    <div class="calculation__form-inputs">
+                        <div class="calculation__form-inputs-item">
+                            <label for="vid">Вид груза:</label>
+                            <input name="vid" id="vid" type="text" placeholder="Вид" required>
+                            <div class="error-message" data-for="vid"></div>
+                        </div>
+                        <div class="calculation__form-inputs-item">
+                            <label for="ves">Вес груза:</label>
+                            <input name="ves" id="ves" type="text" placeholder="2 т" required>
+                            <div class="error-message" data-for="ves"></div>
+                        </div>
+                        <div class="calculation__form-inputs-item">
+                            <label for="deliveryType">Тип доставки:</label>
+                            <select name="deliveryType" id="deliveryType" required>
+                                <option value="" disabled selected>Выберите тип доставки</option>
+                                <option value="автомобильная">Автомобильная</option>
+                                <option value="контейнерная">Контейнерная</option>
+                                <option value="авиаперевозки">Авиаперевозки</option>
+                            </select>
+                            <div class="error-message" data-for="deliveryType"></div>
+                        </div>
+                    </div>
+                    <div class="calculation__form-button">
+                        <button type="button" id="nextBtn1">Далее</button>
+                    </div>
+                </div>
+                <!-- Шаг 2 -->
+                <div class="step step-2" style="display:none;">
+                    <div class="calculation__form-inputs">
+                        <div class="calculation__form-inputs-item">
+                            <label for="otkuda">Откуда забрать:</label>
+                            <input name="otkuda" id="otkuda" type="text" placeholder="г.Москва" required>
+                            <div class="error-message" data-for="otkuda"></div>
+                        </div>
+                        <div class="calculation__form-inputs-item">
+                            <label for="kuda">Куда доставить:</label>
+                            <input name="kuda" id="kuda" type="text" placeholder="г.Красноярск" required>
+                            <div class="error-message" data-for="kuda"></div>
+                        </div>
+                        <div class="calculation__form-inputs-item calculation__form-inputs-item--full">
+                            <label for="message">Сообщение:</label>
+                            <textarea name="message" id="message" placeholder="Ваше сообщение" rows="4"></textarea>
+                            <div class="error-message" data-for="message"></div>
+                        </div>
+                    </div>
+                    <div class="calculation__form-button">
+                        <button type="button" id="prevBtn2">Назад</button>
+                        <button type="button" id="nextBtn2">Далее</button>
+                    </div>
+                </div>
+                <!-- Шаг 3 -->
+                <div class="step step-3" style="display:none;">
+                    <div class="calculation__form-inputs">
+                        <div class="calculation__form-inputs-item">
+                            <label for="phone">Номер телефона:</label>
+                            <input name="phone" id="phone" type="tel" placeholder="+7 (999) 999-99-99" required
+                                pattern="^\+7\s?$\d{3}$\s?\d{3}-\d{2}-\d{2}$">
+                            <div class="error-message" data-for="phone"></div>
+                        </div>
+                        <div class="calculation__form-inputs-item">
+                            <label for="name">Имя:</label>
+                            <input name="name" id="name" type="text" placeholder="Ваше имя" required>
+                            <div class="error-message" data-for="name"></div>
+                        </div>
+                    </div>
+                    <div class="calculation__form-button">
+                        <button type="button" id="prevBtn3">Назад</button>
+                        <button type="submit" id="submitBtn">Расчёт стоимости</button>
+                        <div class="form-message"></div>
+                        <span class="privacy-note">
+                            Нажимая кнопку “Расчёт стоимости”, вы даёте согласие на обработку персональных данных
+                        </span>
+                    </div>
+                </div>
+            </form>
+
+            <div id="formSuccessMessage" class="form-success" style="display:none;">
+                <h3>Форма отправлена</h3>
+                <p>Спасибо за вашу заявку! Мы свяжемся с вами в ближайшее время.</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="FAQ" id="faq">
+        <div class="FAQ__container">
+            <div class="FAQ__title title">
+                Часто задаваемые вопросы
+            </div>
+
+            <div class="FAQ__acord">
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="contacts" id="contacts">
+        <div class="contacts__container">
+            <div class="contacts__content">
+                <div class="contacts__content-title">
+                    Остались вопросы?
+                </div>
+                <div class="contacts__content-main">
+                    Напишите нам сами или оставьте заявку и получите <span class="text-red">бесплатную</span>
+                    консультацию
+                </div>
+                <div class="contacts__content-contacts">
+                    <div class="contacts__content-contacts-phone">
+                        <a href="#">+7 (999) 999 99-99</a>
+                    </div>
+                    <div class="contacts__content-contacts-mail">
+                        <a href="#">cargoexpress@mail.ru</a>
+                    </div>
+                    <div class="contacts__content-contacts-messengers">
+                        <a href="#"><img src="img/contacts/vk.png" alt=""></a>
+                        <a href="#"><img src="img/contacts/tg.png" alt=""></a>
+                        <a href="#"><img src="img/contacts/wsp.png" alt=""></a>
+                    </div>
+                </div>
+            </div>
+            <div class="contacts__form">
+                <form class="contacts__form-form" id="contactForm" action="" method="post" novalidate>
+                    <div class="contacts__form-title">
+                        Оставить заявку
+                    </div>
+                    <label for="applicationName">Ваше имя</label>
+                    <input type="text" id="applicationName" name="applicationName" placeholder="Имя" required>
+                    <div class="error-message" id="errorName" style="color:#ff6b6b; font-size:13px;"></div>
+
+                    <label for="applicationPhone">Ваш телефон</label>
+                    <input type="text" id="applicationPhone" name="applicationPhone" placeholder="Номер телефона"
+                        required>
+                    <div class="error-message" id="errorPhone" style="color:#ff6b6b; font-size:13px;"></div>
+
+                    <label for="applicationMess">Вопрос или комментарий</label>
+                    <textarea id="applicationMess" name="applicationMess" placeholder="Вопрос/комментарий"></textarea>
+                    <div class="error-message" id="errorMess" style="color:#ff6b6b; font-size:13px;"></div>
+
+                    <button type="submit">Отправить</button>
+                    <span>Нажимая кнопку “Отправить”, вы даёте согласие на обработку персональных данных</span>
+                </form>
+                <div id="applicationFormSuccessMessage" style="display:none; line-height: 1.3; font-size:20px;">
+                    Заявка отправленна, мы перезвоним вам в течении 30 минут
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__top-logo">
+                    <a href="/"><img src="img/logo/logo.png" alt=""></a>
+                </div>
+                <div class="footer__top-contacts">
+                    <div class="footer__top-contacts-main">
+                        <div class="footer__top-contacts-main-phone">
+                            <a href="#">+7 (999) 999 99-99</a>
+                        </div>
+                        <div class="footer__top-contacts-main-mail">
+                            <a href="#">cargoexpress@mail.ru</a> 
+                        </div>
+                    </div>
+                    <div class="footer__top-contacts-mess">
+                        <a href="#"><img src="img/contacts/vk.png" alt=""></a>
+                        <a href="#"><img src="img/contacts/tg.png" alt=""></a>
+                        <a href="#"><img src="img/contacts/wsp.png" alt=""></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                © <span id="currentYear"></span> Cargo Express
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>
